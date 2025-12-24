@@ -1,0 +1,43 @@
+{
+  "files": {
+    "main.css": "/static/css/main.0ecc3f26.css",
+    "main.js": "/static/js/main.74c72e44.js",
+    "static/js/453.6eb8b364.chunk.js": "/static/js/453.6eb8b364.chunk.js",
+    "static/media/varanasi-ghats.mp4": "/static/media/varanasi-ghats.78bf793f587458fbddd6.mp4",
+    "static/media/banner2.jpg": "/static/media/banner2.bfbadbb7185bd731f302.jpg",
+    "static/media/FaqBackground.png": "/static/media/FaqBackground.4ac8e6a1888d76382807.png",
+    "static/media/banner1.jpg": "/static/media/banner1.285241ebba89c22df9db.jpg",
+    "static/media/photography-women.jpg": "/static/media/photography-women.8bd41622ff19dabc7d6b.jpg",
+    "static/media/photography-from-boat.jpg": "/static/media/photography-from-boat.4631a4f6649f773bcdee.jpg",
+    "static/media/banner4.jpg": "/static/media/banner4.75e2e542fe95942791e1.jpg",
+    "static/media/banner3.jpg": "/static/media/banner3.4f8af4b820caa6776f29.jpg",
+    "static/media/kashi-temple-inside.jpg": "/static/media/kashi-temple-inside.e04d236283857c7fa132.jpg",
+    "static/media/login2kasi-logo.png": "/static/media/login2kasi-logo.543eb24323e7ffb81d56.png",
+    "static/media/SiberianBirdView.jpeg": "/static/media/SiberianBirdView.865f21d18c8ed681d631.jpeg",
+    "static/media/visitor-3.jpeg": "/static/media/visitor-3.1f10a1ada55582e06262.jpeg",
+    "static/media/visitor-2.jpeg": "/static/media/visitor-2.20983b2d309e2b435cdb.jpeg",
+    "static/media/Hanumanji.jpeg": "/static/media/Hanumanji.1772d655b7d0b9cae094.jpeg",
+    "static/media/team-grp.jpg": "/static/media/team-grp.cca4f5401be0b8d7a371.jpg",
+    "static/media/dashashwamedh-ghat-varanasi.jpg": "/static/media/dashashwamedh-ghat-varanasi.c57542919d9657d8235d.jpg",
+    "static/media/GangaArti2.jpeg": "/static/media/GangaArti2.619acf85f19249346490.jpeg",
+    "static/media/Sangam.jpeg": "/static/media/Sangam.90ef3fa2409f2af0c062.jpeg",
+    "static/media/AnandBhavan.jpeg": "/static/media/AnandBhavan.0e82af06e48ac8f545bb.jpeg",
+    "static/media/HanumanGadhi.jpeg": "/static/media/HanumanGadhi.a0792aa9aa838d2b87c8.jpeg",
+    "static/media/VishwanathDwar.jpeg": "/static/media/VishwanathDwar.4ef00f8773f343ccdb55.jpeg",
+    "static/media/visitor-1.jpeg": "/static/media/visitor-1.b2414644da5c8684b1b1.jpeg",
+    "static/media/SaryuNadi.jpeg": "/static/media/SaryuNadi.948b2cd024801bf6fbda.jpeg",
+    "static/media/RamJanmaBhoomi.jpeg": "/static/media/RamJanmaBhoomi.b321c594d86adf94856d.jpeg",
+    "static/media/visitor-4.jpeg": "/static/media/visitor-4.282f2ffef877d220bc55.jpeg",
+    "static/media/blogs4.avif": "/static/media/blogs4.d79774b2488247378350.avif",
+    "static/media/footer.jpg": "/static/media/footer.4bf7c42f5bc6ecc3f879.jpg",
+    "static/media/contactbanner.avif": "/static/media/contactbanner.dc19537b5cbef8be6808.avif",
+    "index.html": "/index.html",
+    "main.0ecc3f26.css.map": "/static/css/main.0ecc3f26.css.map",
+    "main.74c72e44.js.map": "/static/js/main.74c72e44.js.map",
+    "453.6eb8b364.chunk.js.map": "/static/js/453.6eb8b364.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.0ecc3f26.css",
+    "static/js/main.74c72e44.js"
+  ]
+}
